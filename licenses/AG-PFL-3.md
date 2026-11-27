@@ -1,9 +1,4 @@
-### Часть 3 из 6: `AG-PFL-III.md` (Edition III — Medium Freedom)
 
-<details>
-<summary><b>👉 Нажмите здесь, чтобы открыть кнопку копирования для AG-PFL-III.md</b></summary>
-
-```markdown
 # AG-PFL Edition III — Avet Gyonjyan Personal Freedom License (Medium Freedom)
 
 - **Version:** 1.0 (October 2024)
